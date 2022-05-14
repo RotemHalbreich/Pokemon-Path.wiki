@@ -1,1 +1,1 @@
-Welcome to the Pokemon-Path wiki!
+# *Welcome to the Pokemon-Path wiki!*
